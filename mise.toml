@@ -1,0 +1,11 @@
+min_version = "2026.10.18"
+
+[tools]
+"npm:skills" = "1.9.1"
+
+[env]
+DO_NOT_TRACK = "1"
+
+[tasks.install]
+description = "Install all skills globally for each agent"
+run = "skills add ./skills --global --agent claude-code --agent codex --agent opencode --skill '*' --yes"

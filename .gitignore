@@ -1,0 +1,8 @@
+.DS_Store
+*~
+*.sw[po]
+
+skills-lock.json
+
+/mise.local.toml
+/mise.*.local.toml
